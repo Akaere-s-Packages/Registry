@@ -44,7 +44,7 @@ nix.settings = {
 | github-copilot-cli | archlinux | aur | 1.0.117-1 | yes | 2026-11-28 | [details](https://packages.pysio.online/packages/github-copilot-cli/) |
 | google-chrome | archlinux | aur | 158.0.8127.88-1 | yes | 2026-11-24 | [details](https://packages.pysio.online/packages/google-chrome/) |
 | infisical | archlinux | aur | 0.45.15-1 | yes | 2026-11-26 | [details](https://packages.pysio.online/packages/infisical/) |
-| linuxqq | archlinux | aur | 5:3.2.35_54395-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/linuxqq/) |
+| linuxqq | archlinux | aur | 5:3.2.36_55123-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/linuxqq/) |
 | lolia-cli | archlinux | aur | 0.71.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/lolia-cli/) |
 | netbird-bin | archlinux | aur | 0.84.0-1 | yes | 2026-11-27 | [details](https://packages.pysio.online/packages/netbird-bin/) |
 | nexttrace-bin | archlinux | aur | 1.7.6-1 | yes | 2026-11-06 | [details](https://packages.pysio.online/packages/nexttrace-bin/) |
