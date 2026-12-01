@@ -110,11 +110,11 @@
     "kwi-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1795918876,
-        "narHash": "sha256-g6h7fvhM6XTMyD/CX3o9tR/bFhA8IO3nMyG6vwk43Es=",
+        "lastModified": 1796092067,
+        "narHash": "sha256-CMAEZvHauhFgKrPPf0CVWeO6e/ykWC7d4thYT5zk5I8=",
         "ref": "refs/heads/master",
-        "rev": "11b93b60a21bc770dcc0284351c0db73e3a51c5a",
-        "revCount": 201,
+        "rev": "358774dc62a77647c23840839014d0865f5e6a30",
+        "revCount": 205,
         "type": "git",
         "url": "https://invent.kde.org/utilities/kwi.git"
       },
@@ -203,11 +203,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796002888,
-        "narHash": "sha256-4DAOwgxQWIt1glGffpwDDGH1e9VpWboBvSPzZnbbdpw=",
+        "lastModified": 1796114016,
+        "narHash": "sha256-cX2phgqcTW6q6GYquMgo4ZdXyylnENg84Oj2ehdyj5g=",
         "owner": "can1357",
         "repo": "oh-my-pi",
-        "rev": "e15f9b9ef5f25f842c76a242607f1aca0bedcbc0",
+        "rev": "eb5f79eb9c118b980cf00dbc92606fabe5027194",
         "type": "github"
       },
       "original": {
