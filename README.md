@@ -39,7 +39,7 @@ nix.settings = {
 |---|---|---|---|---|---|---|
 | 1password | archlinux | aur | 8.12.48-25 | yes | 2026-11-25 | [details](https://packages.pysio.online/packages/1password/) |
 | asusctl | archlinux | aur | 6.4.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/asusctl/) |
-| claude-code | archlinux | aur | 2.1.336-1 | yes | 2026-12-04 | [details](https://packages.pysio.online/packages/claude-code/) |
+| claude-code | archlinux | aur | 2.1.337-1 | yes | 2026-12-06 | [details](https://packages.pysio.online/packages/claude-code/) |
 | datagrip | archlinux | aur | 2026.3.0.1-1 | yes | 2026-11-24 | [details](https://packages.pysio.online/packages/datagrip/) |
 | github-copilot-cli | archlinux | aur | 1.0.120-1 | yes | 2026-12-04 | [details](https://packages.pysio.online/packages/github-copilot-cli/) |
 | google-chrome | archlinux | aur | 158.0.8127.107-1 | yes | 2026-12-02 | [details](https://packages.pysio.online/packages/google-chrome/) |
