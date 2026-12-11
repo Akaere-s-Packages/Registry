@@ -53,7 +53,7 @@ nix.settings = {
 | oopz | archlinux | aur | 1.0.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/oopz/) |
 | opencode-bin | archlinux | aur | 1.19.6-1 | yes | 2026-11-17 | [details](https://packages.pysio.online/packages/opencode-bin/) |
 | paru | archlinux | aur | 2.2.1-1 | yes | 2026-11-18 | [details](https://packages.pysio.online/packages/paru/) |
-| pi | archlinux | aur | 1.8.0-1 | yes | 2026-12-04 | [details](https://packages.pysio.online/packages/pi/) |
+| pi | archlinux | aur | 1.9.0-1 | yes | 2026-12-11 | [details](https://packages.pysio.online/packages/pi/) |
 | python-zxing-cpp | archlinux | aur | 3.2.1-1 | yes | 2026-12-05 | [details](https://packages.pysio.online/packages/python-zxing-cpp/) |
 | repoq | archlinux | aur | 0.2.1-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/repoq/) |
 | rog-control-center | archlinux | aur | 6.4.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/rog-control-center/) |
