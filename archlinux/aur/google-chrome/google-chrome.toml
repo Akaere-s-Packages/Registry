@@ -1,4 +1,4 @@
 [PACKAGES]
 name = "google-chrome"
-version = "159.0.8154.58-1"
+version = "159.0.8154.107-1"
 autoupdate = true
