@@ -40,9 +40,9 @@ nix.settings = {
 | 1password | archlinux | aur | 8.12.50-20 | yes | 2026-12-16 | [details](https://packages.pysio.online/packages/1password/) |
 | asusctl | archlinux | aur | 6.4.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/asusctl/) |
 | claude-code | archlinux | aur | 2.1.352-1 | yes | 2026-12-17 | [details](https://packages.pysio.online/packages/claude-code/) |
-| datagrip | archlinux | aur | 2026.3.1-1 | yes | 2026-12-06 | [details](https://packages.pysio.online/packages/datagrip/) |
+| datagrip | archlinux | aur | 2026.3.2-1 | yes | 2026-12-18 | [details](https://packages.pysio.online/packages/datagrip/) |
 | github-copilot-cli | archlinux | aur | 1.0.128-1 | yes | 2026-12-17 | [details](https://packages.pysio.online/packages/github-copilot-cli/) |
-| google-chrome | archlinux | aur | 159.0.8154.107-1 | yes | 2026-12-16 | [details](https://packages.pysio.online/packages/google-chrome/) |
+| google-chrome | archlinux | aur | 159.0.8154.112-1 | yes | 2026-12-18 | [details](https://packages.pysio.online/packages/google-chrome/) |
 | infisical | archlinux | aur | 0.45.22-1 | yes | 2026-12-16 | [details](https://packages.pysio.online/packages/infisical/) |
 | linuxqq | archlinux | aur | 5:3.2.36_55539-1 | yes | 2026-12-11 | [details](https://packages.pysio.online/packages/linuxqq/) |
 | lolia-cli | archlinux | aur | 0.71.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/lolia-cli/) |
