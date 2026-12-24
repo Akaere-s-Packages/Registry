@@ -1,4 +1,4 @@
 [PACKAGES]
 name = "infisical"
-version = "0.45.22-1"
+version = "0.46.4-1"
 autoupdate = true
