@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "storcli"
+version = "007.3811.0000-1"
+autoupdate = true
