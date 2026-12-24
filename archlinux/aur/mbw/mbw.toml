@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "mbw"
+version = "2.0-1"
+autoupdate = true

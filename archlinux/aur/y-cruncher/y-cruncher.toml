@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "y-cruncher"
+version = "0.8.7.9547-1"
+autoupdate = true

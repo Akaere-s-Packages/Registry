@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "intel-mlc"
+version = "3.13-1"
+autoupdate = true
