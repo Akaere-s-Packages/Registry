@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "carapace-bin"
+version = "1.8.6-1"
+autoupdate = true

@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "paseo-bin"
+version = "0.22.4-1"
+autoupdate = true

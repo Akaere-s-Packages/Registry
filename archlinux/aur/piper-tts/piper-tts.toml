@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "piper-tts"
+version = "1.9.2-1"
+autoupdate = true

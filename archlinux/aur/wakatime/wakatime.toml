@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "wakatime"
+version = "2.28.5-2"
+autoupdate = true

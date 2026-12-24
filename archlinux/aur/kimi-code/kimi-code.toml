@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "kimi-code"
+version = "2.6.2-1"
+autoupdate = true
