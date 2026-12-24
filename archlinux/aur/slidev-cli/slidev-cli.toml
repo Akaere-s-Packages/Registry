@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "slidev-cli"
+version = "53.5.2-1"
+autoupdate = true

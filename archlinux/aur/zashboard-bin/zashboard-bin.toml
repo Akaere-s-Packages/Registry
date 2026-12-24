@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "zashboard-bin"
+version = "3.30.0-1"
+autoupdate = true

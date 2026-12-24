@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "rea-agents"
+version = "7.1.0-1"
+autoupdate = true

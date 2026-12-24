@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "orcaslicer-mcp-bin"
+version = "2.5.4_mcp.24-1"
+autoupdate = true

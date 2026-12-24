@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "ecapture-bin"
+version = "2.12.2-1"
+autoupdate = true

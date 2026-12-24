@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "rayburst"
+version = "4.1.4-1"
+autoupdate = true

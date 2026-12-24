@@ -1,0 +1,4 @@
+[PACKAGES]
+name = "antigravity-cli"
+version = "1.6.4_4620199824064512-1"
+autoupdate = true

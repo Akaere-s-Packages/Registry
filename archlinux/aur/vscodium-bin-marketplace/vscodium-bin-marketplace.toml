@@ -1,0 +1,5 @@
+[PACKAGES]
+name = "vscodium-bin-marketplace"
+version = "1.76.0-1"
+autoupdate = true
+aur_depends = ["vscodium-bin"]
