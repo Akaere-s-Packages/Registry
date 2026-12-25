@@ -66,7 +66,7 @@ nix.settings = {
 | orcaslicer-mcp-bin | archlinux | aur | 2.5.4_mcp.24-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/orcaslicer-mcp-bin/) |
 | paru | archlinux | aur | 2.2.1-1 | yes | 2026-11-18 | [details](https://packages.pysio.online/packages/paru/) |
 | paseo-bin | archlinux | aur | 0.22.4-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/paseo-bin/) |
-| pi | archlinux | aur | 1.11.0-2 | yes | 2026-12-22 | [details](https://packages.pysio.online/packages/pi/) |
+| pi | archlinux | aur | 1.12.0-1 | yes | 2026-12-25 | [details](https://packages.pysio.online/packages/pi/) |
 | piper-tts | archlinux | aur | 1.9.2-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/piper-tts/) |
 | python-zxing-cpp | archlinux | aur | 3.2.2-1 | yes | 2026-12-11 | [details](https://packages.pysio.online/packages/python-zxing-cpp/) |
 | qtscrcpy | archlinux | aur | 4.2.1-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/qtscrcpy/) |
