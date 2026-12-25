@@ -1,0 +1,52 @@
+name: storcli
+arch: ${ARCH}
+version: ${VERSION}
+version_schema: none
+release: ${RELEASE}
+section: admin
+priority: optional
+maintainer: Akaere Packages <packages@pysio.online>
+vendor: Akaere Packages
+homepage: https://www.broadcom.com/
+license: LicenseRef-Broadcom-Proprietary
+description: |-
+  CLI program for Broadcom / LSI MegaRAID and HBA controllers
+  Includes both the current SAS 3.5 StorCLI release (/usr/bin/storcli) and
+  the legacy Phase 28 binary (/usr/bin/storcli-legacy) for SAS 9305 controllers,
+  with compatibility symlinks under /opt/MegaRAID/storcli/.
+provides:
+  - storcli64
+conflicts:
+  - storcli64
+replaces:
+  - storcli64
+contents:
+  - src: ./out/storcli
+    dst: /usr/bin/storcli
+    file_info:
+      mode: 0755
+  - src: ./out/storcli-legacy
+    dst: /usr/bin/storcli-legacy
+    file_info:
+      mode: 0755
+  - dst: /opt/MegaRAID/storcli
+    type: dir
+    file_info:
+      mode: 0755
+  - src: /usr/bin/storcli
+    dst: /opt/MegaRAID/storcli/storcli
+    type: symlink
+  - src: /usr/bin/storcli
+    dst: /opt/MegaRAID/storcli/storcli64
+    type: symlink
+  - src: /usr/bin/storcli-legacy
+    dst: /opt/MegaRAID/storcli/storcli-legacy
+    type: symlink
+  - src: ./out/ThirdPartyLicenseNotice.pdf
+    dst: /usr/share/doc/storcli/ThirdPartyLicenseNotice.pdf
+    file_info:
+      mode: 0644
+  - src: ./out/copyright
+    dst: /usr/share/doc/storcli/copyright
+    file_info:
+      mode: 0644

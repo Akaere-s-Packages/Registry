@@ -1,0 +1,52 @@
+name: y-cruncher
+arch: ${ARCH}
+version: ${VERSION}
+version_schema: none
+release: ${RELEASE}
+section: math
+priority: optional
+maintainer: Akaere Packages <packages@pysio.online>
+vendor: Akaere Packages
+homepage: http://www.numberworld.org/y-cruncher
+license: LicenseRef-y-cruncher-NonCommercial
+description: |-
+  Scalable multi-threaded Pi-benchmark and constant computation tool
+  The first scalable multi-threaded Pi-benchmark for multi-core systems,
+  packaged with dynamic oneTBB and NUMA support for Debian 13+ and Ubuntu 24.04+.
+depends:
+  - libc6 (>= 2.38)
+  - libstdc++6 (>= 13)
+  - libgcc-s1
+  - libatomic1
+  - libnuma1
+  - libtbb12
+contents:
+  - src: ./pkg/y-cruncher
+    dst: /usr/lib/y-cruncher/y-cruncher
+    file_info:
+      mode: 0755
+  - src: ./pkg/Binaries
+    dst: /usr/lib/y-cruncher/Binaries
+    type: tree
+  - src: "./pkg/Custom Formulas"
+    dst: "/usr/lib/y-cruncher/Custom Formulas"
+    type: tree
+  - src: /usr/lib/y-cruncher/y-cruncher
+    dst: /usr/bin/y-cruncher
+    type: symlink
+  - src: ./out/y-cruncher-username.conf
+    dst: /etc/xdg/y-cruncher-username.conf
+    type: config|noreplace
+    file_info:
+      mode: 0644
+  - src: /etc/xdg/y-cruncher-username.conf
+    dst: /usr/lib/y-cruncher/Username.txt
+    type: symlink
+  - src: ./out/USAGE
+    dst: /usr/share/doc/y-cruncher/USAGE
+    file_info:
+      mode: 0644
+  - src: ./out/copyright
+    dst: /usr/share/doc/y-cruncher/copyright
+    file_info:
+      mode: 0644

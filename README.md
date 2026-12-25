@@ -32,6 +32,31 @@ nix.settings = {
 
 `nix flake update akaere` then pulls the latest cached revision. Requires the `CACHIX_AUTH_TOKEN` secret (a write token for `akaere`).
 
+## DEB / APT repository
+
+`deb/packages/<name>/{package.sh,nfpm.yaml}` repackages official upstream `amd64` and `arm64` release binaries into `.deb` packages via [`nFPM`](https://nfpm.goreleaser.com/), orchestrated by `workflow-build-kit`'s **deb-repo** workflow (`backends/deb/`). Every push or daily check builds changed/updated packages on native `amd64` and `arm64` runners, tests installation and removal inside clean Debian and Ubuntu containers, publishes a GPG-signed APT repository to `https://repo.lilithya.su/deb`, records `VERSION-RELEASE` in `deb/versions.json`, and syncs metadata to the [website](https://packages.pysio.online). See [`deb/README.md`](deb/README.md) for the recipe specification.
+
+Quick setup on Debian 12+ and Ubuntu 22.04+:
+
+```bash
+curl -fsSL https://repo.lilithya.su/deb/repo.sh | sudo bash
+```
+
+Or configure DEB822 manually:
+
+```bash
+sudo curl -fsSL https://repo.lilithya.su/akaere.gpg -o /usr/share/keyrings/akaere.asc
+sudo tee /etc/apt/sources.list.d/akaere.sources >/dev/null <<EOF
+Types: deb
+URIs: https://repo.lilithya.su/deb
+Suites: stable
+Components: main
+Architectures: $(dpkg --print-architecture)
+Signed-By: /usr/share/keyrings/akaere.asc
+EOF
+sudo apt update
+```
+
 ## Packages
 
 <!-- PACKAGE_TABLE:START -->
