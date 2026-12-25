@@ -7,12 +7,15 @@ Declarative `.deb` packaging recipes (`amd64` / `arm64`) wrapping official upstr
 ```text
 deb/
 ├── packages/
-│   ├── storcli/               # Broadcom MegaRAID StorCLI (amd64 + arm64, current P39 + legacy P28)
-│   │   ├── package.sh
-│   │   └── nfpm.yaml
+│   ├── ddns-go/               # Dynamic DNS updater with WebUI (amd64 + arm64)
+│   ├── ecapture/              # eBPF TLS/system audit tracing utility (amd64 + arm64)
+│   ├── oxidns/                # Programmable Rust DNS engine (amd64 + arm64, Debian 13+ glibc)
+│   ├── q-dns/                 # CLI DNS client with DoT/DoH/DoQ/ODoH (amd64 + arm64)
+│   ├── storcli/               # Broadcom MegaRAID StorCLI (amd64 + arm64, P39 + legacy P28)
+│   ├── vento/                 # VNC/RDP/SPICE/RustDesk remote desktop client (amd64)
+│   ├── vkpeak/                # Vulkan device peak compute & bandwidth profiler (amd64)
+│   ├── wakatime-cli/          # WakaTime CLI for editor plugins (amd64 + arm64)
 │   └── y-cruncher/            # Multi-threaded Pi benchmark (amd64, dynamic oneTBB + NUMA)
-│       ├── package.sh
-│       └── nfpm.yaml
 └── versions.json              # Published VERSION-RELEASE state (managed automatically by CI)
 ```
 

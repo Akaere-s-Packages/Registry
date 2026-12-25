@@ -1,0 +1,33 @@
+name: ecapture
+arch: ${ARCH}
+version: ${VERSION}
+version_schema: none
+release: ${RELEASE}
+section: net
+priority: optional
+maintainer: Akaere Packages <packages@pysio.online>
+vendor: Akaere Packages
+homepage: https://ecapture.cc
+license: Apache-2.0
+description: |-
+  eBPF-based TLS and system audit tracing utility for Linux
+  Inspects user-space OpenSSL, BoringSSL, GnuTLS, Go TLS, NSPR, database
+  queries, and shell audit events on Linux using eBPF without requiring a
+  custom CA certificate or proxy.
+contents:
+  - src: ./out/ecapture
+    dst: /usr/bin/ecapture
+    file_info:
+      mode: 0755
+  - src: ./out/copyright
+    dst: /usr/share/doc/ecapture/copyright
+    file_info:
+      mode: 0644
+  - src: ./out/README.md
+    dst: /usr/share/doc/ecapture/README.md
+    file_info:
+      mode: 0644
+  - src: ./out/README-zh_Hans.md
+    dst: /usr/share/doc/ecapture/README-zh_Hans.md
+    file_info:
+      mode: 0644

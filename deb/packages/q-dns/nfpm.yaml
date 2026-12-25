@@ -1,0 +1,31 @@
+name: q-dns
+arch: ${ARCH}
+version: ${VERSION}
+version_schema: none
+release: ${RELEASE}
+section: net
+priority: optional
+maintainer: Akaere Packages <packages@pysio.online>
+vendor: Akaere Packages
+homepage: https://github.com/natesales/q
+license: GPL-3.0-only
+description: |-
+  Tiny command-line DNS client with DoT, DoH, DoQ and ODoH support
+  Command-line DNS client supporting UDP, TCP, DNS-over-TLS (DoT),
+  DNS-over-HTTPS (DoH), DNS-over-QUIC (DoQ), and Oblivious DoH (ODoH),
+  with colorized and structured output formats.
+depends:
+  - ca-certificates
+contents:
+  - src: ./out/q
+    dst: /usr/bin/q
+    file_info:
+      mode: 0755
+  - src: ./out/copyright
+    dst: /usr/share/doc/q-dns/copyright
+    file_info:
+      mode: 0644
+  - src: ./out/README.md
+    dst: /usr/share/doc/q-dns/README.md
+    file_info:
+      mode: 0644

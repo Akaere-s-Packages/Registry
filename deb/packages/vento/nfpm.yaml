@@ -1,0 +1,37 @@
+name: vento
+arch: ${ARCH}
+version: ${VERSION}
+version_schema: none
+release: ${RELEASE}
+section: net
+priority: optional
+maintainer: Akaere Packages <packages@pysio.online>
+vendor: Akaere Packages
+homepage: https://pgaskin.net/vento
+license: GPL-3.0-only
+description: |-
+  Fast, fluid VNC, RDP, SPICE and RustDesk remote desktop client
+  Cross-platform remote desktop client supporting RFB/VNC (built-in, LibVNC,
+  TigerVNC, RealVNC), RDP (built-in and FreeRDP), SPICE, and RustDesk with
+  hardware-accelerated video decoding.
+depends:
+  - libc6 (>= 2.27)
+  - libgcc-s1
+  - libstdc++6
+  - zlib1g
+  - ca-certificates
+contents:
+  - src: ./out/vento
+    dst: /usr/lib/vento/vento
+    file_info:
+      mode: 0755
+  - src: ./out/lib
+    dst: /usr/lib/vento/lib
+    type: tree
+  - src: /usr/lib/vento/vento
+    dst: /usr/bin/vento
+    type: symlink
+  - src: ./out/copyright
+    dst: /usr/share/doc/vento/copyright
+    file_info:
+      mode: 0644

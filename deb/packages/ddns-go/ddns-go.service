@@ -1,0 +1,14 @@
+[Unit]
+Description=ddns-go Dynamic DNS Client
+Documentation=https://github.com/jeessy2/ddns-go
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/ddns-go -c /var/lib/ddns-go/ddns_go_config.yaml
+StateDirectory=ddns-go
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
