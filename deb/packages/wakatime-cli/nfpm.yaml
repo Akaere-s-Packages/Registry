@@ -1,0 +1,30 @@
+name: wakatime-cli
+arch: ${ARCH}
+version: ${VERSION}
+version_schema: none
+release: ${RELEASE}
+section: devel
+priority: optional
+maintainer: Akaere Packages <packages@pysio.online>
+vendor: Akaere Packages
+homepage: https://wakatime.com/plugins
+license: BSD-3-Clause
+description: |-
+  Command-line interface used by WakaTime text editor plugins
+  Core CLI binary that collects coding activity heartbeats from editor
+  plugins and sends metrics to WakaTime or compatible servers.
+  Includes a compatibility symlink at /usr/bin/wakatime.
+depends:
+  - ca-certificates
+contents:
+  - src: ./out/wakatime-cli
+    dst: /usr/bin/wakatime-cli
+    file_info:
+      mode: 0755
+  - src: /usr/bin/wakatime-cli
+    dst: /usr/bin/wakatime
+    type: symlink
+  - src: ./out/copyright
+    dst: /usr/share/doc/wakatime-cli/copyright
+    file_info:
+      mode: 0644

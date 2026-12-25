@@ -1,0 +1,39 @@
+name: ddns-go
+arch: ${ARCH}
+version: ${VERSION}
+version_schema: none
+release: ${RELEASE}
+section: net
+priority: optional
+maintainer: Akaere Packages <packages@pysio.online>
+vendor: Akaere Packages
+homepage: https://github.com/jeessy2/ddns-go
+license: MIT
+description: |-
+  Simple and easy-to-use dynamic DNS updater with WebUI
+  Automatically obtains public IPv4/IPv6 addresses and updates DNS records
+  across Cloudflare, Aliyun, DNSPod, Tencent Cloud, Huawei Cloud, Porkbun,
+  GoDaddy, Namecheap, NameSilo, custom webhooks, and more.
+depends:
+  - ca-certificates
+contents:
+  - src: ./out/ddns-go
+    dst: /usr/bin/ddns-go
+    file_info:
+      mode: 0755
+  - src: ./ddns-go.service
+    dst: /usr/lib/systemd/system/ddns-go.service
+    file_info:
+      mode: 0644
+  - src: ./out/copyright
+    dst: /usr/share/doc/ddns-go/copyright
+    file_info:
+      mode: 0644
+  - src: ./out/README.md
+    dst: /usr/share/doc/ddns-go/README.md
+    file_info:
+      mode: 0644
+  - src: ./out/README_EN.md
+    dst: /usr/share/doc/ddns-go/README_EN.md
+    file_info:
+      mode: 0644
