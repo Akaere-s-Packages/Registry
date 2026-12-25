@@ -1,0 +1,46 @@
+name: deb-repo
+
+# Builds, container-tests, signs, and publishes .deb packages defined under
+# deb/packages/<name>/ via workflow-build-kit's deb-repo.yml. Completely
+# separate from the archlinux/aur/*/*.toml pacman pipeline.
+
+on:
+  pull_request:
+    paths:
+      - "deb/**"
+      - "!deb/versions.json"
+      - "!deb/**/*.md"
+      - ".github/workflows/deb-repo.yml"
+  push:
+    paths:
+      - "deb/**"
+      - "!deb/versions.json"
+      - "!deb/**/*.md"
+      - ".github/workflows/deb-repo.yml"
+  schedule:
+    - cron: "20 3 * * *" # daily at 03:20 UTC
+  workflow_dispatch:
+    inputs:
+      packages:
+        description: "Space-separated NAME or NAME@VERSION (empty = check all packages)"
+        required: false
+        type: string
+      force-rebuild:
+        description: "Ignore deb/versions.json and rebuild even if already published"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  deb-repo:
+    uses: Akaere-s-Packages/workflow-build-kit/.github/workflows/deb-repo.yml@main
+    with:
+      packages: ${{ inputs.packages }}
+      force-rebuild: ${{ inputs.force-rebuild }}
+      base-sha: ${{ github.event.pull_request.base.sha || github.event.before }}
+    secrets: inherit
