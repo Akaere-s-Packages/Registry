@@ -1,0 +1,48 @@
+name: oxidns
+arch: ${ARCH}
+version: ${VERSION}
+version_schema: none
+release: ${RELEASE}
+section: net
+priority: optional
+maintainer: Akaere Packages <packages@pysio.online>
+vendor: Akaere Packages
+homepage: https://oxidns.org
+license: GPL-3.0-or-later
+description: |-
+  High-performance programmable DNS engine written in Rust
+  Flexible pipeline-based DNS routing engine with built-in plugin system,
+  management HTTP API, and static WebUI. Repackaged from upstream Debian
+  glibc binaries for Debian 13 (trixie) and newer.
+depends:
+  - libc6 (>= 2.39)
+  - libgcc-s1
+  - ca-certificates
+contents:
+  - src: ./out/oxidns
+    dst: /usr/bin/oxidns
+    file_info:
+      mode: 0755
+  - src: ./out/config.yaml
+    dst: /etc/oxidns/config.yaml
+    type: config|noreplace
+    file_info:
+      mode: 0644
+  - src: ./out/webui
+    dst: /usr/share/oxidns/webui
+    type: tree
+  - dst: /var/lib/oxidns
+    type: dir
+    file_info:
+      mode: 0755
+  - src: /usr/share/oxidns/webui
+    dst: /var/lib/oxidns/webui
+    type: symlink
+  - src: ./oxidns.service
+    dst: /usr/lib/systemd/system/oxidns.service
+    file_info:
+      mode: 0644
+  - src: ./out/copyright
+    dst: /usr/share/doc/oxidns/copyright
+    file_info:
+      mode: 0644
