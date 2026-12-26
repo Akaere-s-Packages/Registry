@@ -44,7 +44,7 @@ nix.settings = {
 | carapace-bin | archlinux | aur | 1.8.6-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/carapace-bin/) |
 | claude-code | archlinux | aur | 2.1.358-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/claude-code/) |
 | datagrip | archlinux | aur | 2026.3.2-1 | yes | 2026-12-18 | [details](https://packages.pysio.online/packages/datagrip/) |
-| ddns-go-bin | archlinux | aur | 6.18.4-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/ddns-go-bin/) |
+| ddns-go-bin | archlinux | aur | 6.18.5-1 | yes | 2026-12-26 | [details](https://packages.pysio.online/packages/ddns-go-bin/) |
 | ecapture-bin | archlinux | aur | 2.12.2-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/ecapture-bin/) |
 | github-copilot-cli | archlinux | aur | 1.0.129-1 | yes | 2026-12-18 | [details](https://packages.pysio.online/packages/github-copilot-cli/) |
 | google-chrome | archlinux | aur | 159.0.8154.112-1 | yes | 2026-12-18 | [details](https://packages.pysio.online/packages/google-chrome/) |
