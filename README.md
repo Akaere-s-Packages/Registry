@@ -81,7 +81,7 @@ nix.settings = {
 | slidev-cli | archlinux | aur | 53.5.2-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/slidev-cli/) |
 | sparkle-bin | archlinux | aur | 1.26.11-1 | yes | 2026-12-04 | [details](https://packages.pysio.online/packages/sparkle-bin/) |
 | storcli | archlinux | aur | 007.3811.0000-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/storcli/) |
-| supergfxctl | archlinux | aur | 5.2.7-2 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/supergfxctl/) |
+| supergfxctl | archlinux | aur | 5.2.7-3 | yes | 2026-12-26 | [details](https://packages.pysio.online/packages/supergfxctl/) |
 | visual-studio-code-bin | archlinux | aur | 1.151.1-2 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/visual-studio-code-bin/) |
 | vscodium-bin | archlinux | aur | 1.143.17232-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/vscodium-bin/) |
 | vscodium-bin-marketplace | archlinux | aur | 1.76.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/vscodium-bin-marketplace/) |
