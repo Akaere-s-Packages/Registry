@@ -14,9 +14,17 @@ permissions:
   contents: write
   issues: write
   actions: read
+  id-token: write
+  attestations: write
 
 jobs:
   build-publish:
+    permissions:
+      contents: write
+      issues: write
+      actions: read
+      id-token: write
+      attestations: write
     uses: Akaere-s-Packages/workflow-build-kit/.github/workflows/build-publish.yml@main
     with:
       clean-only: true

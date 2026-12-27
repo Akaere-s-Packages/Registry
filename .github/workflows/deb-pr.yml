@@ -1,0 +1,27 @@
+name: deb-pr
+
+# Validates and container-tests changed .deb package recipes on pull requests
+# (including pull requests from forks) without requesting write permissions or
+# secrets. Publishing only runs on main via deb-repo.yml.
+
+on:
+  pull_request:
+    paths:
+      - "deb/**"
+      - "!deb/versions.json"
+      - "!deb/**/*.md"
+      - ".github/workflows/deb-pr.yml"
+      - ".github/workflows/deb-repo.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  deb-pr:
+    permissions:
+      contents: read
+    uses: Akaere-s-Packages/workflow-build-kit/.github/workflows/deb-repo.yml@main
+    with:
+      base-sha: ${{ github.event.pull_request.base.sha }}
+    # Deliberately no `secrets: inherit` and strictly read-only permissions so
+    # PRs from external forks run cleanly without permission-elevation errors.

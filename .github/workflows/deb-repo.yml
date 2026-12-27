@@ -1,21 +1,18 @@
 name: deb-repo
 
 # Builds, container-tests, signs, and publishes .deb packages defined under
-# deb/packages/<name>/ via workflow-build-kit's deb-repo.yml. Completely
-# separate from the archlinux/aur/*/*.toml pacman pipeline.
+# deb/packages/<name>/ via workflow-build-kit's deb-repo.yml. Pull requests are
+# validated by deb-pr.yml with read-only permissions; completely separate from
+# the archlinux/aur/*/*.toml pacman pipeline.
 
 on:
-  pull_request:
-    paths:
-      - "deb/**"
-      - "!deb/versions.json"
-      - "!deb/**/*.md"
-      - ".github/workflows/deb-repo.yml"
   push:
+    branches: [main]
     paths:
       - "deb/**"
       - "!deb/versions.json"
       - "!deb/**/*.md"
+      - ".github/workflows/deb-pr.yml"
       - ".github/workflows/deb-repo.yml"
   schedule:
     - cron: "20 3 * * *" # daily at 03:20 UTC
@@ -38,9 +35,13 @@ permissions:
 
 jobs:
   deb-repo:
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
     uses: Akaere-s-Packages/workflow-build-kit/.github/workflows/deb-repo.yml@main
     with:
-      packages: ${{ inputs.packages }}
-      force-rebuild: ${{ inputs.force-rebuild }}
-      base-sha: ${{ github.event.pull_request.base.sha || github.event.before }}
+      packages: ${{ inputs.packages || '' }}
+      force-rebuild: ${{ github.event_name == 'workflow_dispatch' && (inputs.force-rebuild == true || inputs.force-rebuild == 'true') }}
+      base-sha: ${{ github.event.before || '' }}
     secrets: inherit
