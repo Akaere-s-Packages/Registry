@@ -7,8 +7,8 @@ RELEASE=1
 
 TEST_CMD='test -x /usr/bin/vkpeak
 ! ldd /usr/bin/vkpeak | grep -q "not found"
-out=$(vkpeak 2>&1 || true)
-echo "$out" | grep -qE "No vulkan device|device[[:space:]]*="
+out=$(vkpeak 0 copy-h2h 2>&1 || true)
+echo "$out" | grep -qE "No vulkan device|copy-h2h[[:space:]]*="
 dpkg -L vkpeak | grep -q /usr/share/doc/vkpeak/copyright
 dpkg -L vkpeak | grep -q /usr/share/doc/vkpeak/README.md'
 

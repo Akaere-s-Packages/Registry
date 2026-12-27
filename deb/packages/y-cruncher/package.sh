@@ -7,7 +7,6 @@ BRANCHES=(0)
 RELEASE=1
 # Upstream dynamic Linux build is compiled against Ubuntu 24.04 (glibc 2.38, libstdc++ 13).
 MAX_GLIBC=2.38
-PKG_DEB_IMAGES="docker.io/library/debian:13 docker.io/library/ubuntu:24.04"
 
 TEST_CMD='test -L /usr/bin/y-cruncher
 test -f /etc/xdg/y-cruncher-username.conf
