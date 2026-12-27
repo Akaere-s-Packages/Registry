@@ -6,7 +6,6 @@ BRANCHES=("*")
 RELEASE=1
 # Upstream Debian releases link against glibc 2.39 (supported by Debian 13 trixie, glibc 2.41).
 MAX_GLIBC=2.41
-PKG_DEB_IMAGES="docker.io/library/debian:13"
 
 TEST_CMD='oxidns --version | grep -q "^oxidns "
 ! ldd /usr/bin/oxidns | grep -q "not found"
