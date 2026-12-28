@@ -81,7 +81,7 @@ sudo apt update
 | lolia-cli | archlinux | aur | 0.71.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/lolia-cli/) |
 | mbw | archlinux | aur | 2.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/mbw/) |
 | mstflint | archlinux | aur | 4.38.1.1-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/mstflint/) |
-| netbird-bin | archlinux | aur | 0.86.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/netbird-bin/) |
+| netbird-bin | archlinux | aur | 0.86.1-1 | yes | 2026-12-28 | [details](https://packages.pysio.online/packages/archlinux/netbird-bin/) |
 | nexttrace-bin | archlinux | aur | 1.7.7-1 | yes | 2026-12-07 | [details](https://packages.pysio.online/packages/archlinux/nexttrace-bin/) |
 | noto-fonts-sc | archlinux | aur | 2:20210430-2 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/noto-fonts-sc/) |
 | oh-my-pi-bin | archlinux | aur | 19.8.15-1 | yes | 2026-12-27 | [details](https://packages.pysio.online/packages/archlinux/oh-my-pi-bin/) |
