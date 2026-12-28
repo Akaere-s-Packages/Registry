@@ -1,4 +1,4 @@
 [PACKAGES]
 name = "ladybird-bin"
-version = "2026.52.0-1"
+version = "2026.52.1-1"
 autoupdate = true
