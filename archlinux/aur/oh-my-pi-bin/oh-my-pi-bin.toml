@@ -2,3 +2,4 @@
 name = "oh-my-pi-bin"
 version = "19.8.16-1"
 autoupdate = true
+# w1ah POC: harmless trailing comment, no values changed
