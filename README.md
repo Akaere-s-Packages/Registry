@@ -90,7 +90,7 @@ sudo apt update
 | optiscaler-client-bin | archlinux | aur | 1.1.0-2 | yes | 2026-12-27 | [details](https://packages.pysio.online/packages/archlinux/optiscaler-client-bin/) |
 | orcaslicer-mcp-bin | archlinux | aur | 2.5.4_mcp.24-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/orcaslicer-mcp-bin/) |
 | paru | archlinux | aur | 2.2.1-1 | yes | 2026-11-18 | [details](https://packages.pysio.online/packages/archlinux/paru/) |
-| paseo-bin | archlinux | aur | 0.22.4-2 | yes | 2026-12-27 | [details](https://packages.pysio.online/packages/archlinux/paseo-bin/) |
+| paseo-bin | archlinux | aur | 0.23.0-1 | yes | 2026-12-29 | [details](https://packages.pysio.online/packages/archlinux/paseo-bin/) |
 | pi | archlinux | aur | 1.12.0-1 | yes | 2026-12-25 | [details](https://packages.pysio.online/packages/archlinux/pi/) |
 | piper-tts | archlinux | aur | 1.9.2-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/piper-tts/) |
 | python-zxing-cpp | archlinux | aur | 3.2.2-1 | yes | 2026-12-11 | [details](https://packages.pysio.online/packages/archlinux/python-zxing-cpp/) |
