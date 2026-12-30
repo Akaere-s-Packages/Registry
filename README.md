@@ -87,7 +87,7 @@ sudo apt update
 | oh-my-pi-bin | archlinux | aur | 19.9.0-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/oh-my-pi-bin/) |
 | oopz | archlinux | aur | 1.0.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/oopz/) |
 | opencode-bin | archlinux | aur | 1.19.6-1 | yes | 2026-11-17 | [details](https://packages.pysio.online/packages/archlinux/opencode-bin/) |
-| optiscaler-client-bin | archlinux | aur | 1.1.0-2 | yes | 2026-12-27 | [details](https://packages.pysio.online/packages/archlinux/optiscaler-client-bin/) |
+| optiscaler-client-bin | archlinux | aur | 1.2.0-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/optiscaler-client-bin/) |
 | orcaslicer-mcp-bin | archlinux | aur | 2.5.4_mcp.24-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/orcaslicer-mcp-bin/) |
 | paru | archlinux | aur | 2.2.1-1 | yes | 2026-11-18 | [details](https://packages.pysio.online/packages/archlinux/paru/) |
 | paseo-bin | archlinux | aur | 0.23.0-1 | yes | 2026-12-29 | [details](https://packages.pysio.online/packages/archlinux/paseo-bin/) |
