@@ -84,7 +84,7 @@ sudo apt update
 | netbird-bin | archlinux | aur | 0.86.1-1 | yes | 2026-12-28 | [details](https://packages.pysio.online/packages/archlinux/netbird-bin/) |
 | nexttrace-bin | archlinux | aur | 1.7.7-1 | yes | 2026-12-07 | [details](https://packages.pysio.online/packages/archlinux/nexttrace-bin/) |
 | noto-fonts-sc | archlinux | aur | 2:20210430-2 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/noto-fonts-sc/) |
-| oh-my-pi-bin | archlinux | aur | 19.9.0-1 | yes | 2026-12-29 | [details](https://packages.pysio.online/packages/archlinux/oh-my-pi-bin/) |
+| oh-my-pi-bin | archlinux | aur | 19.9.0-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/oh-my-pi-bin/) |
 | oopz | archlinux | aur | 1.0.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/oopz/) |
 | opencode-bin | archlinux | aur | 1.19.6-1 | yes | 2026-11-17 | [details](https://packages.pysio.online/packages/archlinux/opencode-bin/) |
 | optiscaler-client-bin | archlinux | aur | 1.1.0-2 | yes | 2026-12-27 | [details](https://packages.pysio.online/packages/archlinux/optiscaler-client-bin/) |
