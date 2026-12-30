@@ -63,7 +63,7 @@ sudo apt update
 | Package | Distro | Source | Version | Autoupdate | Last Updated | Details |
 |---|---|---|---|---|---|---|
 | 1password | archlinux | aur | 8.12.50-20 | yes | 2026-12-16 | [details](https://packages.pysio.online/packages/archlinux/1password/) |
-| antigravity-cli | archlinux | aur | 1.6.4_4620199824064512-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/antigravity-cli/) |
+| antigravity-cli | archlinux | aur | 1.6.5_6320729260687360-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/antigravity-cli/) |
 | antigravity-ide | archlinux | aur | 2.10.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/antigravity-ide/) |
 | asusctl | archlinux | aur | 6.4.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/asusctl/) |
 | carapace-bin | archlinux | aur | 1.8.6-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/carapace-bin/) |
@@ -84,7 +84,7 @@ sudo apt update
 | netbird-bin | archlinux | aur | 0.86.1-1 | yes | 2026-12-28 | [details](https://packages.pysio.online/packages/archlinux/netbird-bin/) |
 | nexttrace-bin | archlinux | aur | 1.7.7-1 | yes | 2026-12-07 | [details](https://packages.pysio.online/packages/archlinux/nexttrace-bin/) |
 | noto-fonts-sc | archlinux | aur | 2:20210430-2 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/noto-fonts-sc/) |
-| oh-my-pi-bin | archlinux | aur | 19.8.16-1 | yes | 2026-12-29 | [details](https://packages.pysio.online/packages/archlinux/oh-my-pi-bin/) |
+| oh-my-pi-bin | archlinux | aur | 19.9.0-1 | yes | 2026-12-29 | [details](https://packages.pysio.online/packages/archlinux/oh-my-pi-bin/) |
 | oopz | archlinux | aur | 1.0.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/oopz/) |
 | opencode-bin | archlinux | aur | 1.19.6-1 | yes | 2026-11-17 | [details](https://packages.pysio.online/packages/archlinux/opencode-bin/) |
 | optiscaler-client-bin | archlinux | aur | 1.1.0-2 | yes | 2026-12-27 | [details](https://packages.pysio.online/packages/archlinux/optiscaler-client-bin/) |
