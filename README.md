@@ -69,7 +69,7 @@ sudo apt update
 | carapace-bin | archlinux | aur | 1.8.6-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/carapace-bin/) |
 | claude-code | archlinux | aur | 2.1.358-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/claude-code/) |
 | datagrip | archlinux | aur | 2026.3.2-1 | yes | 2026-12-18 | [details](https://packages.pysio.online/packages/archlinux/datagrip/) |
-| ddns-go-bin | archlinux | aur | 7.0.2-1 | yes | 2026-12-29 | [details](https://packages.pysio.online/packages/archlinux/ddns-go-bin/) |
+| ddns-go-bin | archlinux | aur | 7.0.3-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/ddns-go-bin/) |
 | ecapture-bin | archlinux | aur | 2.12.2-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/ecapture-bin/) |
 | github-copilot-cli | archlinux | aur | 1.0.129-1 | yes | 2026-12-18 | [details](https://packages.pysio.online/packages/archlinux/github-copilot-cli/) |
 | google-chrome | archlinux | aur | 159.0.8154.112-1 | yes | 2026-12-18 | [details](https://packages.pysio.online/packages/archlinux/google-chrome/) |
@@ -115,7 +115,7 @@ sudo apt update
 | y-cruncher | archlinux | aur | 0.8.7.9547-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/y-cruncher/) |
 | yubico-authenticator | archlinux | aur | 7.5.2-1 | yes | 2026-12-15 | [details](https://packages.pysio.online/packages/archlinux/yubico-authenticator/) |
 | zashboard-bin | archlinux | aur | 3.30.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/zashboard-bin/) |
-| zensmu-bin | archlinux | aur | 0.13.18-1 | yes | 2026-12-27 | [details](https://packages.pysio.online/packages/archlinux/zensmu-bin/) |
+| zensmu-bin | archlinux | aur | 0.13.19-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/zensmu-bin/) |
 | zulu-17-bin | archlinux | aur | 17.0.21.1-1 | yes | 2026-12-23 | [details](https://packages.pysio.online/packages/archlinux/zulu-17-bin/) |
 | zulu-21-bin | archlinux | aur | 21.0.13.1-1 | yes | 2026-11-23 | [details](https://packages.pysio.online/packages/archlinux/zulu-21-bin/) |
 | ddns-go | deb | nfpm | 7.0.2-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/deb/ddns-go/) |
