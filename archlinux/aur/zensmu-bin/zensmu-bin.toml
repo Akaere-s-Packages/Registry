@@ -1,4 +1,4 @@
 [PACKAGES]
 name = "zensmu-bin"
-version = "0.13.18-1"
+version = "0.13.19-1"
 autoupdate = true
