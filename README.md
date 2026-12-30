@@ -108,8 +108,8 @@ sudo apt update
 | storcli | archlinux | aur | 007.3811.0000-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/storcli/) |
 | supergfxctl | archlinux | aur | 5.2.7-3 | yes | 2026-12-26 | [details](https://packages.pysio.online/packages/archlinux/supergfxctl/) |
 | visual-studio-code-bin | archlinux | aur | 1.151.1-2 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/visual-studio-code-bin/) |
-| vscodium-bin | archlinux | aur | 1.143.17232-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/vscodium-bin/) |
-| vscodium-bin-marketplace | archlinux | aur | 1.76.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/vscodium-bin-marketplace/) |
+| vscodium-bin | archlinux | aur | 1.143.17232-2 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/vscodium-bin/) |
+| vscodium-bin-marketplace | archlinux | aur | 1.76.0-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/vscodium-bin-marketplace/) |
 | wakatime | archlinux | aur | 2.28.5-2 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/wakatime/) |
 | xmtr-bin | archlinux | aur | 0.4.4-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/xmtr-bin/) |
 | y-cruncher | archlinux | aur | 0.8.7.9547-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/y-cruncher/) |
