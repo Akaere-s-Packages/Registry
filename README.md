@@ -63,7 +63,7 @@ sudo apt update
 | Package | Distro | Source | Version | Autoupdate | Last Updated | Details |
 |---|---|---|---|---|---|---|
 | 1password | archlinux | aur | 8.12.50-20 | yes | 2026-12-16 | [details](https://packages.pysio.online/packages/archlinux/1password/) |
-| antigravity-cli | archlinux | aur | 1.6.5_6320729260687360-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/antigravity-cli/) |
+| antigravity-cli | archlinux | aur | 1.6.6_5246849309868032-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/antigravity-cli/) |
 | antigravity-ide | archlinux | aur | 2.10.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/antigravity-ide/) |
 | asusctl | archlinux | aur | 6.4.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/asusctl/) |
 | carapace-bin | archlinux | aur | 1.8.6-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/carapace-bin/) |
