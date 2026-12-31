@@ -118,7 +118,7 @@ sudo apt update
 | zensmu-bin | archlinux | aur | 0.13.19-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/zensmu-bin/) |
 | zulu-17-bin | archlinux | aur | 17.0.21.1-1 | yes | 2026-12-23 | [details](https://packages.pysio.online/packages/archlinux/zulu-17-bin/) |
 | zulu-21-bin | archlinux | aur | 21.0.13.1-1 | yes | 2026-11-23 | [details](https://packages.pysio.online/packages/archlinux/zulu-21-bin/) |
-| ddns-go | deb | nfpm | 7.0.2-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/deb/ddns-go/) |
+| ddns-go | deb | nfpm | 7.0.5-1 | yes | 2026-12-31 | [details](https://packages.pysio.online/packages/deb/ddns-go/) |
 | ecapture | deb | nfpm | 2.12.2-1 | yes | 2026-12-27 | [details](https://packages.pysio.online/packages/deb/ecapture/) |
 | oxidns | deb | nfpm | 1.7.1-1 | yes | 2026-12-27 | [details](https://packages.pysio.online/packages/deb/oxidns/) |
 | q-dns | deb | nfpm | 0.19.12-1 | yes | 2026-12-27 | [details](https://packages.pysio.online/packages/deb/q-dns/) |
