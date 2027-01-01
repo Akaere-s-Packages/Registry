@@ -1,4 +1,4 @@
 [PACKAGES]
 name = "ddns-go-bin"
-version = "7.0.7-1"
+version = "7.0.8-1"
 autoupdate = true
