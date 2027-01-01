@@ -76,7 +76,7 @@ sudo apt update
 | infisical | archlinux | aur | 0.46.4-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/infisical/) |
 | intel-mlc | archlinux | aur | 3.13-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/intel-mlc/) |
 | kimi-code | archlinux | aur | 2.6.2-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/kimi-code/) |
-| ladybird-bin | archlinux | aur | 2026.52.1-1 | yes | 2026-12-28 | [details](https://packages.pysio.online/packages/archlinux/ladybird-bin/) |
+| ladybird-bin | archlinux | aur | 2026.53.1-1 | yes | 2027-01-01 | [details](https://packages.pysio.online/packages/archlinux/ladybird-bin/) |
 | linuxqq | archlinux | aur | 5:3.2.36_55723-1 | yes | 2026-12-18 | [details](https://packages.pysio.online/packages/archlinux/linuxqq/) |
 | lolia-cli | archlinux | aur | 0.71.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/lolia-cli/) |
 | mbw | archlinux | aur | 2.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/mbw/) |
