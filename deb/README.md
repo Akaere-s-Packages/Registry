@@ -15,7 +15,8 @@ deb/
 │   ├── vento/                 # VNC/RDP/SPICE/RustDesk remote desktop client (amd64)
 │   ├── vkpeak/                # Vulkan device peak compute & bandwidth profiler (amd64)
 │   ├── wakatime-cli/          # WakaTime CLI for editor plugins (amd64 + arm64)
-│   └── y-cruncher/            # Multi-threaded Pi benchmark (amd64, dynamic oneTBB + NUMA)
+│   ├── y-cruncher/            # Multi-threaded Pi benchmark (amd64, dynamic oneTBB + NUMA)
+│   └── zswap-cli/             # Linux zswap kernel module configuration CLI (amd64 + arm64)
 └── versions.json              # Published VERSION-RELEASE state (managed automatically by CI)
 ```
 
