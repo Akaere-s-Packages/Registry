@@ -96,7 +96,7 @@ sudo apt update
 | python-zxing-cpp | archlinux | aur | 3.2.2-1 | yes | 2026-12-11 | [details](https://packages.pysio.online/packages/archlinux/python-zxing-cpp/) |
 | qtscrcpy | archlinux | aur | 4.2.1-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/qtscrcpy/) |
 | rayburst | archlinux | aur | 4.1.4-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/rayburst/) |
-| rea-agents | archlinux | aur | 7.1.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/rea-agents/) |
+| rea-agents | archlinux | aur | 7.2.0-1 | yes | 2027-01-01 | [details](https://packages.pysio.online/packages/archlinux/rea-agents/) |
 | repoq | archlinux | aur | 0.2.1-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/repoq/) |
 | rog-control-center | archlinux | aur | 6.4.0-1 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/rog-control-center/) |
 | samsung-unified-driver | archlinux | aur | 1.00.39-11 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/samsung-unified-driver/) |
