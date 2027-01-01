@@ -104,7 +104,7 @@ sudo apt update
 | samsung-unified-driver-printer | archlinux | aur | 1.00.39-11 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/samsung-unified-driver-printer/) |
 | samsung-unified-driver-scanner | archlinux | aur | 1.00.39-11 | yes | 2026-11-01 | [details](https://packages.pysio.online/packages/archlinux/samsung-unified-driver-scanner/) |
 | slidev-cli | archlinux | aur | 53.5.2-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/slidev-cli/) |
-| sparkle-bin | archlinux | aur | 1.26.11-1 | yes | 2026-12-04 | [details](https://packages.pysio.online/packages/archlinux/sparkle-bin/) |
+| sparkle-bin | archlinux | aur | 1.26.12-1 | yes | 2027-01-01 | [details](https://packages.pysio.online/packages/archlinux/sparkle-bin/) |
 | storcli | archlinux | aur | 007.3811.0000-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/storcli/) |
 | supergfxctl | archlinux | aur | 5.2.7-3 | yes | 2026-12-26 | [details](https://packages.pysio.online/packages/archlinux/supergfxctl/) |
 | visual-studio-code-bin | archlinux | aur | 1.151.1-2 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/visual-studio-code-bin/) |
