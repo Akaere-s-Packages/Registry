@@ -90,7 +90,7 @@ sudo apt update
 | optiscaler-client-bin | archlinux | aur | 1.2.1-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/optiscaler-client-bin/) |
 | orcaslicer-mcp-bin | archlinux | aur | 2.5.4_mcp.24-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/orcaslicer-mcp-bin/) |
 | paru | archlinux | aur | 2.2.1-1 | yes | 2026-11-18 | [details](https://packages.pysio.online/packages/archlinux/paru/) |
-| paseo-bin | archlinux | aur | 0.23.2-1 | yes | 2026-12-31 | [details](https://packages.pysio.online/packages/archlinux/paseo-bin/) |
+| paseo-bin | archlinux | aur | 0.23.3-1 | yes | 2027-01-02 | [details](https://packages.pysio.online/packages/archlinux/paseo-bin/) |
 | pi | archlinux | aur | 1.12.0-1 | yes | 2026-12-25 | [details](https://packages.pysio.online/packages/archlinux/pi/) |
 | piper-tts | archlinux | aur | 1.9.2-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/piper-tts/) |
 | python-zxing-cpp | archlinux | aur | 3.2.2-1 | yes | 2026-12-11 | [details](https://packages.pysio.online/packages/archlinux/python-zxing-cpp/) |
@@ -115,7 +115,7 @@ sudo apt update
 | y-cruncher | archlinux | aur | 0.8.7.9547-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/y-cruncher/) |
 | yubico-authenticator | archlinux | aur | 7.5.2-1 | yes | 2026-12-15 | [details](https://packages.pysio.online/packages/archlinux/yubico-authenticator/) |
 | zashboard-bin | archlinux | aur | 3.30.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/zashboard-bin/) |
-| zensmu-bin | archlinux | aur | 0.13.19-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/zensmu-bin/) |
+| zensmu-bin | archlinux | aur | 0.14.0-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/zensmu-bin/) |
 | zulu-17-bin | archlinux | aur | 17.0.21.1-1 | yes | 2026-12-23 | [details](https://packages.pysio.online/packages/archlinux/zulu-17-bin/) |
 | zulu-21-bin | archlinux | aur | 21.0.13.1-1 | yes | 2026-11-23 | [details](https://packages.pysio.online/packages/archlinux/zulu-21-bin/) |
 | ddns-go | deb | nfpm | 7.0.9-1 | yes | 2027-01-01 | [details](https://packages.pysio.online/packages/deb/ddns-go/) |
