@@ -115,7 +115,7 @@ sudo apt update
 | y-cruncher | archlinux | aur | 0.8.7.9547-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/y-cruncher/) |
 | yubico-authenticator | archlinux | aur | 7.5.2-1 | yes | 2026-12-15 | [details](https://packages.pysio.online/packages/archlinux/yubico-authenticator/) |
 | zashboard-bin | archlinux | aur | 3.30.0-1 | yes | 2026-12-24 | [details](https://packages.pysio.online/packages/archlinux/zashboard-bin/) |
-| zensmu-bin | archlinux | aur | 0.14.0-1 | yes | 2026-12-30 | [details](https://packages.pysio.online/packages/archlinux/zensmu-bin/) |
+| zensmu-bin | archlinux | aur | 0.14.0-1 | yes | 2027-01-02 | [details](https://packages.pysio.online/packages/archlinux/zensmu-bin/) |
 | zulu-17-bin | archlinux | aur | 17.0.21.1-1 | yes | 2026-12-23 | [details](https://packages.pysio.online/packages/archlinux/zulu-17-bin/) |
 | zulu-21-bin | archlinux | aur | 21.0.13.1-1 | yes | 2026-11-23 | [details](https://packages.pysio.online/packages/archlinux/zulu-21-bin/) |
 | ddns-go | deb | nfpm | 7.0.9-1 | yes | 2027-01-01 | [details](https://packages.pysio.online/packages/deb/ddns-go/) |
